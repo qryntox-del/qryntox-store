@@ -1,0 +1,261 @@
+[
+  {
+    "name": "urban_archive_project",
+    "fields": [
+      {
+        "name": "projectName",
+        "type": "text",
+        "description": "Name of the project",
+        "options": null
+      },
+      {
+        "name": "category",
+        "type": "text",
+        "description": "Category of the project",
+        "options": null
+      },
+      {
+        "name": "thumbnailImage",
+        "type": "text",
+        "description": "URL of the thumbnail image",
+        "options": null
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "description": "Description of the project",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "submissions",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Name of the submitter or submission",
+        "options": null
+      },
+      {
+        "name": "imageUrl",
+        "type": "text",
+        "description": "URL of the submitted image",
+        "options": null
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "description": "Description of the submission",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "products",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Product name",
+        "options": null
+      },
+      {
+        "name": "price",
+        "type": "text",
+        "description": "Product price",
+        "options": null
+      },
+      {
+        "name": "image",
+        "type": "text",
+        "description": "Product image URL",
+        "options": null
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "description": "Product description",
+        "options": null
+      },
+      {
+        "name": "stock",
+        "type": "number",
+        "description": "Number of items available",
+        "options": null
+      },
+      {
+        "name": "inStock",
+        "type": "bool",
+        "description": "Whether the item is currently in stock",
+        "options": null
+      },
+      {
+        "name": "sizes",
+        "type": "array",
+        "description": "Available sizes for the product",
+        "options": null
+      },
+      {
+        "name": "images",
+        "type": "array",
+        "description": "Additional product images",
+        "options": null
+      },
+      {
+        "name": "category",
+        "type": "text",
+        "description": "Product category",
+        "options": null
+      },
+      {
+        "name": "sku",
+        "type": "text",
+        "description": "Stock Keeping Unit",
+        "options": null
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "description": "Product Active or Draft Status",
+        "options": null
+      },
+      {
+        "name": "showAddToCart",
+        "type": "bool",
+        "description": "Toggle for showing the add to cart button",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "orders",
+    "fields": [
+      {
+        "name": "orderId",
+        "type": "text",
+        "description": "Order ID",
+        "options": null
+      },
+      {
+        "name": "customerName",
+        "type": "text",
+        "description": "Customer Name",
+        "options": null
+      },
+      {
+        "name": "total",
+        "type": "text",
+        "description": "Order Total",
+        "options": null
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "description": "Order Status",
+        "options": null
+      },
+      {
+        "name": "shippingAddress",
+        "type": "text",
+        "description": "Shipping Address",
+        "options": null
+      },
+      {
+        "name": "paymentStatus",
+        "type": "text",
+        "description": "Payment Status",
+        "options": null
+      },
+      {
+        "name": "items",
+        "type": "text",
+        "description": "JSON string of items ordered",
+        "options": null
+      },
+      {
+        "name": "paymentId",
+        "type": "text",
+        "description": "Payment Gateway Transaction ID",
+        "options": null
+      },
+      {
+        "name": "courier",
+        "type": "text",
+        "description": "Courier Name for Shipping",
+        "options": null
+      },
+      {
+        "name": "trackingNumber",
+        "type": "text",
+        "description": "Tracking Number",
+        "options": null
+      },
+      {
+        "name": "estDelivery",
+        "type": "text",
+        "description": "Estimated Delivery Date",
+        "options": null
+      },
+      {
+        "name": "utr",
+        "type": "text",
+        "description": "Transaction UTR or Reference",
+        "options": null
+      },
+      {
+        "name": "customerPhone",
+        "type": "text",
+        "description": "Customer Phone Number",
+        "options": null
+      },
+      {
+        "name": "customerCity",
+        "type": "text",
+        "description": "Customer City",
+        "options": null
+      },
+      {
+        "name": "customerState",
+        "type": "text",
+        "description": "Customer State",
+        "options": null
+      },
+      {
+        "name": "customerPincode",
+        "type": "text",
+        "description": "Customer Pincode",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "users",
+    "fields": [
+      {
+        "name": "googleId",
+        "type": "text",
+        "description": "Unique Google Identity ID for the user",
+        "options": null
+      },
+      {
+        "name": "email",
+        "type": "text",
+        "description": "User's email address from Google",
+        "options": null
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "description": "User's full name from Google",
+        "options": null
+      },
+      {
+        "name": "profileData",
+        "type": "text",
+        "description": "JSON string containing shipping address, mobile, and other profile details",
+        "options": null
+      }
+    ]
+  }
+]
